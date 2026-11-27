@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600">
+  <rect width="900" height="600" fill="#c6d3d4"/>
+  <path d="M0 416 900 288v312H0Z" fill="#263238"/>
+  <path d="M0 493 900 364" stroke="#e9b348" stroke-width="6" stroke-dasharray="35 25"/>
+  <rect x="77" y="70" width="746" height="435" fill="#f3f2ee" stroke="#111" stroke-width="8"/>
+  <path d="M77 142h746" stroke="#111" stroke-width="7"/>
+  <text x="117" y="119" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#111">BENS GARAGE / EST. 2022</text>
+  <text x="117" y="218" font-family="Arial,sans-serif" font-size="45" font-weight="900" fill="#111">RIDE YOUR</text>
+  <text x="117" y="267" font-family="Arial,sans-serif" font-size="45" font-weight="900" fill="#111">OWN LIGHT.</text>
+  <path d="M119 300h258" stroke="#ff2a2a" stroke-width="10"/>
+  <circle cx="592" cy="316" r="116" fill="#d9d4c8" stroke="#111" stroke-width="7"/>
+  <circle cx="592" cy="316" r="80" fill="none" stroke="#111" stroke-width="6"/>
+  <circle cx="592" cy="316" r="17" fill="#ff2a2a"/>
+  <path d="m465 302 95-33 98 18 44 47-38 28H494l-29-28Z" fill="#25353b" stroke="#111" stroke-width="7"/>
+  <path d="m531 281 24-30h50l37 33m-139 60h-27m221-6h27" fill="none" stroke="#e9b348" stroke-width="10"/>
+  <text x="120" y="368" font-family="Arial,sans-serif" font-size="18" fill="#4a4a4a">MODIFIKASI • KELISTRIKAN • LIGHTING</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600">
+  <rect width="900" height="600" fill="#d9e5d2"/>
+  <path d="M0 430 206 300l184 106 205-185 305 198v181H0Z" fill="#91aa83"/>
+  <rect x="98" y="74" width="704" height="416" fill="#f3f2ee" stroke="#111" stroke-width="8"/>
+  <path d="M98 140h704" stroke="#111" stroke-width="7"/>
+  <circle cx="132" cy="106" r="8" fill="#ff2a2a"/>
+  <circle cx="158" cy="106" r="8" fill="#111"/>
+  <text x="146" y="216" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#111">KIAN CINTA</text>
+  <text x="146" y="260" font-family="Arial,sans-serif" font-size="17" fill="#4a4a4a">MENU SEHAT UNTUK HARI INI</text>
+  <rect x="146" y="297" width="260" height="114" fill="#e7e2d4" stroke="#111" stroke-width="3"/>
+  <circle cx="203" cy="354" r="35" fill="#d38d46"/>
+  <circle cx="203" cy="354" r="22" fill="#70945d"/>
+  <path d="M261 335h112m-112 23h86m-86 23h98" stroke="#111" stroke-width="8"/>
+  <rect x="442" y="297" width="260" height="114" fill="#f4d0b1" stroke="#111" stroke-width="3"/>
+  <path d="M499 375q10-47 47-48 38 1 50 48" fill="#bb5e42" stroke="#111" stroke-width="3"/>
+  <circle cx="545" cy="346" r="22" fill="#efb95b"/>
+  <path d="M591 335h83m-83 23h65m-65 23h77" stroke="#111" stroke-width="8"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600">
+  <rect width="900" height="600" fill="#e8c9bc"/>
+  <path d="M0 0h900v600H0Z" fill="#e8c9bc"/>
+  <rect x="87" y="66" width="726" height="467" fill="#f3f2ee" stroke="#111" stroke-width="8"/>
+  <path d="M87 136h726" stroke="#111" stroke-width="7"/>
+  <text x="122" y="112" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#111">BEAUTY STUDIO / JOURNAL</text>
+  <text x="124" y="226" font-family="Arial,sans-serif" font-size="51" font-weight="700" fill="#111">CARE, WITH</text>
+  <text x="124" y="281" font-family="Arial,sans-serif" font-size="51" font-weight="700" fill="#111">INTENTION.</text>
+  <path d="M125 308h251" stroke="#ff2a2a" stroke-width="9"/>
+  <text x="126" y="351" font-family="Arial,sans-serif" font-size="17" fill="#4a4a4a">PERAWATAN YANG SESUAI UNTUK ANDA</text>
+  <rect x="126" y="383" width="248" height="75" fill="#e7d9d1" stroke="#111" stroke-width="3"/>
+  <circle cx="159" cy="419" r="17" fill="#ff2a2a"/>
+  <path d="M153 419h12m-6-6v12" stroke="#f3f2ee" stroke-width="3"/>
+  <text x="188" y="414" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#111">TANYA STUDIO</text>
+  <text x="188" y="437" font-family="Arial,sans-serif" font-size="12" fill="#4a4a4a">FAQ CHAT ASSISTANT</text>
+  <path d="M579 187q79-84 158 0v180q-79 84-158 0z" fill="#d4aa97" stroke="#111" stroke-width="6"/>
+  <path d="M600 262q59-62 117 0m-93 29q34-32 69 0" fill="none" stroke="#111" stroke-width="5"/>
+  <circle cx="658" cy="331" r="11" fill="#ff2a2a"/>
+</svg>
